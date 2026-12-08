@@ -1,0 +1,2 @@
+# Sentiment Analysis API
+Install requirements, run python train.py to fine-tune DistilBERT on IMDb (2,000 training and 500 test samples), then docker compose up --build. Open http://localhost:8000/docs. Run pytest -q for four API tests using mocked inference. Accuracy, Docker build and cloud deployment have not yet been verified. Local development only; add authentication and secure secrets before public deployment. AI-assisted implementation pending review.
