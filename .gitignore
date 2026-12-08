@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.db
+*.joblib
+model/
+checkpoints/
+target/
+train.csv
+ml-100k/
