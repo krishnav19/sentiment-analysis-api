@@ -1,0 +1,2 @@
+# Deployment guide
+Train the model locally with `python train.py`. On an existing Linux EC2 instance with Docker and Compose installed, copy the repository and trained model directory over SSH, then run `docker compose up --build -d`. The API binds to localhost; use an SSH tunnel for private testing. For public access configure HTTPS, authentication, rate limiting, secret management and database backups first. No AWS resources have been provisioned and no deployment has been verified. Cloud resources may incur costs.
